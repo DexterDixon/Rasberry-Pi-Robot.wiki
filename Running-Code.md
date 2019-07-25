@@ -20,18 +20,18 @@
 `cd ..` - Goes to the previous directory. For example, if you go to the Desktop and then want to navigate to Downloads.
 
 **Ex.**
-1. `cd Desktop`
+* `cd Desktop`
 
-2. `cd ..`
+* `cd ..`
 
-3. `cd Downloads`
+* `cd Downloads`
 
 
 `sudo` - Adding sudo before any command runs that command with administrative privileges.  
 
 **Ex.**
 
-`sudo python example.py` 
+* `sudo python example.py` 
 
 
 
