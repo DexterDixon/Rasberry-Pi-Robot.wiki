@@ -7,3 +7,5 @@
 
 [Code Examples](https://github.com/DexterDixon/Rasberry-Pi-Robot)
 
+[Useful Links/Parts List](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Useful-Links)
+
