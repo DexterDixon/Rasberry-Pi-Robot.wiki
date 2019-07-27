@@ -2,7 +2,7 @@
 * Open the terminal and you should see "cv" which indicates that you are in the virtual environment
 <img src="https://user-images.githubusercontent.com/42393991/61848315-b311a800-ae7b-11e9-8f77-765975e74d55.jpg" alt="virtualenv" width="300" height="250">
 
-* If you are not in the virtual environment or got out, then run the below commands to enter it again.
+* If you are not in the virtual environment or got exited somehow, then run the below commands to enter it again.
 
      `source ~/.profile`
 
