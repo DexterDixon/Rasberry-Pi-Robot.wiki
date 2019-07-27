@@ -12,6 +12,6 @@ If you find any issues or want to make suggestions for things to be added please
 
 * [Useful Software/Websites](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Useful-Software-Websites)
 
-* [Issue Submition](https://github.com/DexterDixon/Rasberry-Pi-Robot/issues)
+* [How to Submit an Issue](https://help.github.com/en/articles/creating-an-issue)
 
 
