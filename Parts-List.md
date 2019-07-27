@@ -1,0 +1,11 @@
+## Parts List/Tutorials (Incomplete)
+* **_Servo/Motor Driver_**
+    * [Adafruit Servo Hat](https://www.adafruit.com/product/2327) - Tutorial page is [here](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/overview)
+    * [Adafruit Servo Bonnet](https://www.adafruit.com/product/3416) - Smaller version of hat. Can also find on Amazon
+* **_Raspberry Pi_**
+    * [Raspberry Pi Model B Board](https://www.amazon.com/Raspberry-Pi-MS-004-00000024-Model-Board/dp/B01LPLPBS8) - Everything is tested on an RPI 3 B+, but this should work with any RPI board.
+    * [Raspberry Pi Starter Kit](https://www.amazon.com/CanaKit-Raspberry-Starter-Premium-Black/dp/B07BCC8PK7/ref=sr_1_5?crid=1SH3F06NZ4CF6&keywords=raspberry+pi+3+b%2B&qid=1564192515&s=gateway&sprefix=raspbeery+%2Caps%2C148&sr=8-5) - A useful kit that includes a lot of what you'll need. Additional option [here](https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY/ref=sr_1_4?crid=1SH3F06NZ4CF6&keywords=raspberry+pi+3+b%2B&qid=1564192515&s=gateway&sprefix=raspbeery+%2Caps%2C148&sr=8-4)
+* **_Battery_**
+    * [12V, 3000mAh NiMH Battery](https://www.gobilda.com/nimh-battery-12v-3000mah-xt30-connector-mh-fc-20a-fuse-12-20/) - This will be used to power everything. We use this specific battery because it fits right into a GoBuilda channel.
+* **_Step Down Voltage Module_**
+    * [Step Down Converter](https://www.amazon.com/dp/B07121W7Q4/ref=sspa_dk_detail_5?psc=1&pd_rd_i=B07121W7Q4&pd_rd_w=LtBFS&pf_rd_p=733540df-430d-45cd-9525-21bc15b0e6cc&pd_rd_wg=vnxPV&pf_rd_r=M2B26FPW6ZMDAF5SG66M&pd_rd_r=9afad042-3b03-11e9-9504-33c6fb073752) - This is to step down the power from our battery, so we can power the RPI. You don't have to use this specific one. Any 12V-5V converter with a USB output and two-wire input will work.
