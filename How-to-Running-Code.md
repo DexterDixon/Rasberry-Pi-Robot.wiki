@@ -1,4 +1,4 @@
-# How to Run Code
+# Running Code
 * Open the terminal and you should see "cv" which indicates that you are in the virtual environment
 <img src="https://user-images.githubusercontent.com/42393991/61848315-b311a800-ae7b-11e9-8f77-765975e74d55.jpg" alt="virtualenv" width="300" height="250">
 
