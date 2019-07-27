@@ -2,16 +2,16 @@
 
 If you find any issues or want to make suggestions for things to be added please submit an issue [here.](https://github.com/DexterDixon/Rasberry-Pi-Robot/issues)
 ### Use the links below or sidebar to navigate the pages
-[Installation ](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Installation)
+* [Installation ](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Installation)
 
-[Running Code](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Running-Code)
+* [Running Code](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Running-Code)
 
-[Code Examples](https://github.com/DexterDixon/Rasberry-Pi-Robot)
+* [Code Examples](https://github.com/DexterDixon/Rasberry-Pi-Robot)
 
-[Parts List](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Parts-List)
+* [Parts List](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Parts-List)
 
-[Useful Software/Websites](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Useful-Software-Websites)
+* [Useful Software/Websites](https://github.com/DexterDixon/Rasberry-Pi-Robot/wiki/Useful-Software-Websites)
 
-[Issue Submition](https://github.com/DexterDixon/Rasberry-Pi-Robot/issues)
+* [Issue Submition](https://github.com/DexterDixon/Rasberry-Pi-Robot/issues)
 
 
