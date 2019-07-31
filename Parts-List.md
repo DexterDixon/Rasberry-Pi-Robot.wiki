@@ -9,3 +9,6 @@
     * [12V, 3000mAh NiMH Battery](https://www.gobilda.com/nimh-battery-12v-3000mah-xt30-connector-mh-fc-20a-fuse-12-20/) - This will be used to power everything. We use this specific battery because it fits right into a GoBuilda channel.
 * **_Step Down Voltage Module_**
     * [Step Down Converter](https://www.amazon.com/dp/B07121W7Q4/ref=sspa_dk_detail_5?psc=1&pd_rd_i=B07121W7Q4&pd_rd_w=LtBFS&pf_rd_p=733540df-430d-45cd-9525-21bc15b0e6cc&pd_rd_wg=vnxPV&pf_rd_r=M2B26FPW6ZMDAF5SG66M&pd_rd_r=9afad042-3b03-11e9-9504-33c6fb073752) - This is to step down the power from our battery, so we can power the RPI. You don't have to use this specific one. Any 12V-5V converter with a USB output and two-wire input will work.
+* **_Gobilda required parts_**
+    * [drivetrain]
+    * [arm]
