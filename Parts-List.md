@@ -21,5 +21,5 @@
          * [1301 Series Clamping Hub (6mm D-Bore)](https://www.gobilda.com/1301-series-clamping-hub-6mm-d-bore/)
          * [3601 Series Rhino Wheel (14mm Bore, 96mm Diameter)](https://www.gobilda.com/3601-series-high-grip-smooth-tread-wheel-14mm-bore-96mm-diameter/)
      * **Linear lift**
-          * [Kit](https://www.gobilda.com/linear-actuator-kit-1120-series-201mm-stroke-8mm-lead/)This is a simple linear screw lift kit, can be used for many tasks,and devices including claws, and other mechanisms.
+          * [link](https://www.gobilda.com/linear-actuator-kit-1120-series-201mm-stroke-8mm-lead/)This is a simple linear screw lift kit, can be used for many tasks,and devices including claws, and other mechanisms.
     
