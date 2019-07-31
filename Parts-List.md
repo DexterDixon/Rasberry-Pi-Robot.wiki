@@ -16,8 +16,8 @@
 
          * [1201 Series Quad Block Pattern Mount (43-2)](https://www.gobilda.com/1201-series-quad-block-pattern-mount-43-2/)
          * [2800 Series Zinc-Plated Steel Socket Head Screw (M4 x 0.7mm, 10mm Length)](https://www.gobilda.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-10mm-length-25-pack/)
-    * [1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore)](https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/)
-    * [5202 Series Yellow Jacket Planetary Gear Motor (50.9:1 Ratio, 117 RPM, 3.3 - 5V Encoder](https://www.gobilda.com/5202-series-yellow-jacket-planetary-gear-motor-50-9-1-ratio-117-rpm-3-3-5v-encoder/)
-    * [1301 Series Clamping Hub (6mm D-Bore)](https://www.gobilda.com/1301-series-clamping-hub-6mm-d-bore/)
-    * [3601 Series Rhino Wheel (14mm Bore, 96mm Diameter)](https://www.gobilda.com/3601-series-high-grip-smooth-tread-wheel-14mm-bore-96mm-diameter/)
+         * [1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore)](https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/)
+         * [5202 Series Yellow Jacket Planetary Gear Motor (50.9:1 Ratio, 117 RPM, 3.3 - 5V Encoder](https://www.gobilda.com/5202-series-yellow-jacket-planetary-gear-motor-50-9-1-ratio-117-rpm-3-3-5v-encoder/)
+         * [1301 Series Clamping Hub (6mm D-Bore)](https://www.gobilda.com/1301-series-clamping-hub-6mm-d-bore/)
+         * [3601 Series Rhino Wheel (14mm Bore, 96mm Diameter)](https://www.gobilda.com/3601-series-high-grip-smooth-tread-wheel-14mm-bore-96mm-diameter/)
     
