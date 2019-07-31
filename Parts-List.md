@@ -9,7 +9,8 @@
     * [12V, 3000mAh NiMH Battery](https://www.gobilda.com/nimh-battery-12v-3000mah-xt30-connector-mh-fc-20a-fuse-12-20/) - This will be used to power everything. We use this specific battery because it fits right into a GoBuilda channel.
 * **_Step Down Voltage Module_**
     * [Step Down Converter](https://www.amazon.com/dp/B07121W7Q4/ref=sspa_dk_detail_5?psc=1&pd_rd_i=B07121W7Q4&pd_rd_w=LtBFS&pf_rd_p=733540df-430d-45cd-9525-21bc15b0e6cc&pd_rd_wg=vnxPV&pf_rd_r=M2B26FPW6ZMDAF5SG66M&pd_rd_r=9afad042-3b03-11e9-9504-33c6fb073752) - This is to step down the power from our battery, so we can power the RPI. You don't have to use this specific one. Any 12V-5V converter with a USB output and two-wire input will work.
-* **_Gobilda required parts_**
-    * [4-1120 Series U-Channel (9 Hole, 240mm Length)](https://www.gobilda.com/1120-series-u-channel-9-hole-240mm-length/)
+* **_Gobilda required parts, the # symbol represents quantity_**
+    * [4#-1120 Series U-Channel (9 Hole, 240mm Length)](https://www.gobilda.com/1120-series-u-channel-9-hole-240mm-length/)
 
-    * [arm]
+    * [4#-1201 Series Quad Block Pattern Mount (43-2)](https://www.gobilda.com/1201-series-quad-block-pattern-mount-43-2/)
+    * [2#-2800 Series Zinc-Plated Steel Socket Head Screw (M4 x 0.7mm, 10mm Length)](https://www.gobilda.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-10mm-length-25-pack/)
