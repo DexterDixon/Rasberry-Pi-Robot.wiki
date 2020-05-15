@@ -1,6 +1,6 @@
 # Welcome to the Rasberry-Pi-Robot wiki!
 ## Install Using Disk Image File
-Check out my video if you prefer a video https://www.youtube.com/watch?v=tqLcMdNlc-c&t=12s
+Check out my video if you want a better visual https://www.youtube.com/watch?v=tqLcMdNlc-c&t=12s
 1. You will need to install [Etcher](https://www.balena.io/etcher/) which is used for cloning SD cards for Raspberry Pi.
 <img src="https://user-images.githubusercontent.com/42393991/61768004-0cae9f80-adb4-11e9-8fcb-3d527ac312f5.PNG" alt="Etcher" width="450" height="400">
 
